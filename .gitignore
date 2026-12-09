@@ -1,2 +1,5 @@
 .env
 __pycache__/
+*.pdf
+.ipynb_checkpoints/
+.DS_Store
